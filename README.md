@@ -1,0 +1,1 @@
+Streams CSV rows describing font subset builds and OpenAPI routes, flushing line-buffered tab-separated endpoint inventories directly to stdout.
