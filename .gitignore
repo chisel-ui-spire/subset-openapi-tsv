@@ -1,0 +1,10 @@
+# local ignores - chisel-ui-spire
+node_modules/
+dist/
+.DS_Store
+build/
+.env.local
+Thumbs.db
+.env.*.local
+.direnv/
+.idea/
